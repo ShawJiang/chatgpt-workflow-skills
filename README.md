@@ -2,7 +2,7 @@
 
 用于把反复说明的改稿要求变成可复用的 ChatGPT 工作流程。
 
-目前收录 [按反馈修订现稿](skills/revise-from-feedback/SKILL.md)。它用于已有底稿的局部修改，也能把会议反馈整理成逐页改动。v0.2.0 在定稿时识别多份材料共同采纳的改法，经确认后输出可保存到私有项目的规则。
+目前收录 [按反馈修订现稿](skills/revise-from-feedback/SKILL.md)。它用于已有底稿的局部修改，也能把会议反馈整理成逐页改动。定稿时识别多份材料共同采纳的改法，经确认后输出可保存到私有项目的规则。v0.3.0 要求候选里的每项要求分别获得两份独立材料的支持。
 
 ## 在 ChatGPT 使用
 
@@ -12,4 +12,4 @@
 
 项目资料适合存放当前确认稿、业务口径和范文。技能记录操作方法。开发测试使用虚构材料，实际项目资料由使用者管理。
 
-参见 [工作规则](docs/workflow.md)、[基础修订测试](eval/cases.md)、[跨聊天规则学习测试](eval/learning-cases.md)、[v0.1.0 验收记录](eval/results-v0.1.0.md) 和 [v0.2.0 验收记录](eval/results-v0.2.0.md)。
+参见 [工作规则](docs/workflow.md)、[基础修订测试](eval/cases.md)、[跨聊天规则学习测试](eval/learning-cases.md)、[候选规则证据回归](eval/evidence-regression.md)、[v0.1.0 验收记录](eval/results-v0.1.0.md) 和 [v0.2.0 验收记录](eval/results-v0.2.0.md)。
