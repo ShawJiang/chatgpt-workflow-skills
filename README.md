@@ -12,4 +12,4 @@
 
 项目资料适合存放当前确认稿、业务口径和范文。技能记录操作方法。开发测试使用虚构材料，实际项目资料由使用者管理。
 
-参见 [工作规则](docs/workflow.md)、[基础修订测试](eval/cases.md)、[跨聊天规则学习测试](eval/learning-cases.md) 和 [v0.1.0 验收记录](eval/results-v0.1.0.md)。
+参见 [工作规则](docs/workflow.md)、[基础修订测试](eval/cases.md)、[跨聊天规则学习测试](eval/learning-cases.md)、[v0.1.0 验收记录](eval/results-v0.1.0.md) 和 [v0.2.0 验收记录](eval/results-v0.2.0.md)。
