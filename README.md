@@ -8,8 +8,8 @@
 
 1. 从 [Releases](https://github.com/ShawJiang/chatgpt-workflow-skills/releases) 下载 `revise-from-feedback.zip`。
 2. 在支持 Skills 的 ChatGPT 网页账号中进入 **插件 → 技能 → 添加 → 从电脑上传**，选择该 ZIP。也可以打开技能编辑器，将 [SKILL.md](skills/revise-from-feedback/SKILL.md) 的名称、描述和正文分别粘贴到对应字段。
-3. 新开聊天，附上现稿和本次反馈。第一次可在输入框用 `@` 选择 `revise-from-feedback`，再说「第 3 页按反馈改，给我可直接替换的文本」。
+3. 网页端切到 **Work**，新开聊天，附上现稿和本次反馈。第一次可在输入框用 `@` 选择 `revise from feedback`，再说「第 3 页按反馈改，给我可直接替换的文本」。技能卡片菜单也提供「聊天」入口。
 
 项目资料适合存放当前确认稿、业务口径和范文。技能记录操作方法。开发测试使用虚构材料，实际项目资料由使用者管理。
 
-参见 [工作规则](docs/workflow.md) 和 [测试用例](eval/cases.md)。
+参见 [工作规则](docs/workflow.md)、[测试用例](eval/cases.md) 和 [网页版验收记录](eval/results-v0.1.0.md)。
